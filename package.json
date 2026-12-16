@@ -1,0 +1,17 @@
+{
+  "name": "pi-provider-synthetic",
+  "version": "0.1.0",
+  "description": "Synthetic (synthetic.new) model provider for the pi coding agent",
+  "type": "module",
+  "keywords": ["pi-package", "pi-extension", "synthetic", "llm-provider"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/herrwerktag/pi-provider-synthetic.git"
+  },
+  "pi": {
+    "extensions": ["./index.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
